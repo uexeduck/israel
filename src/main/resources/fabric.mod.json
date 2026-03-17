@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "israel",
+  "version": "${version}",
+  "name": "israel",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/israel/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "idf.telaviv.israel.client.IsraelDataGenerator"
+    ],
+    "client": [
+      "idf.telaviv.israel.client.IsraelClient"
+    ],
+    "main": [
+      "idf.telaviv.israel.Israel"
+    ]
+  },
+  "mixins": [
+    "israel.mixins.json",
+    {
+      "config": "israel.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}

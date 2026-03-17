@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "idf.telaviv.israel.mixin.client",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "TitleMixin",
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
